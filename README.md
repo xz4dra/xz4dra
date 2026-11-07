@@ -1,27 +1,42 @@
-# Xh4dra
+# 💻 Xz4dra
 
-**Разработчик по Minecraft на Java | Бывший Python-разработчик**
+> **Systems Engineer** | **TUI Architect** | **Backend Developer**
 
-[![Windows](https://img.shields.io/badge/Windows-0078D6?logo=windows&logoColor=white)](https://microsoft.com/windows)
-[![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)](https://python.org)
-[![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white)](https://java.com)
-[![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ%20IDEA-000000?logo=intellij-idea&logoColor=white)](https://www.jetbrains.com/idea/)
+Проектирую и разрабатываю высокопроизводительные приложения для терминала. Верен философии Unix и минимализму: создаю инструменты, которые работают быстро, живут в консоли и не требуют лишних ресурсов.
 
 ---
 
-## Технологический стек
+### 🚀 Стек и Окружение
 
-### ОС и инструменты
-- **ОС**: Windows 11
-- **Редактор**: IntelliJ IDEA, VS Code
-- **Прочее**: Git, Gradle, Maven
+- **OS:** CachyOS (Arch-based) 🐧
+- **WM:** Hyprland (Wayland) 💻
+- **Языки:** Python (TUI, API, Automation), Java (Backend), Bash
+- **Архитектура:** Event-Driven, REST API, Headless Services
 
-### Языки программирования
-- **Java**: Minecraft Forge/Fabric, Bukkit/Spigot/Paper
+### 🛠 Инструменты
+
+![CachyOS](https://img.shields.io/badge/CachyOS-1793D1?style=for-the-badge&logo=arch-linux&logoColor=white)
+![Hyprland](https://img.shields.io/badge/Hyprland-00AAAA?style=for-the-badge&logo=wayland&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 
 ---
 
-## Статистика GitHub
+### 📦 Избранные проекты
 
-[![Статистика GitHub](https://github-readme-stats.vercel.app/api?username=Xh4dra&show_icons=true&theme=default)](https://github.com/Xh4dra)
-[![Самые используемые языки](https://github-readme-stats.vercel.app/api/top-langs/?username=Xh4dra&layout=compact&theme=default)](https://github.com/Xh4dra)
+#### [DeepCode](https://github.com/Xz4dra/deepcode)
+> Мощный TUI-редактор кода на Python (Textual) с интегрированной архитектурой клиент-сервер.
+- Полноценный локальный HTTP-сервер (REST API) для управления файловой системой и воркспейсом.
+- Строгий контроль доступа через Bearer-токены.
+- Интерфейс в стиле OpenCode V2 (Glassmorphism, TokyoNight).
+- Полная поддержка мыши и хоткеев уровня IDE.
+
+---
+
+### 📊 GitHub Статистика
+
+![Твоя статистика](https://github-readme-stats.vercel.app/api?username=Xz4dra&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117)
+![Топ языков](https://github-readme-stats.vercel.app/api/top-langs/?username=Xz4dra&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117)
+
+---
+*«Simplicity is prerequisite for reliability.» — Edsger W. Dijkstra*
